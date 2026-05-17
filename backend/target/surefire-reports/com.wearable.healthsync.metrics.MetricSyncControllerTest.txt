@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.wearable.healthsync.metrics.MetricSyncControllerTest
+-------------------------------------------------------------------------------
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.854 s -- in com.wearable.healthsync.metrics.MetricSyncControllerTest

@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: health_sync
+      MYSQL_USER: health_sync
+      MYSQL_PASSWORD: health_sync
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - health-sync-mysql:/var/lib/mysql
+
+volumes:
+  health-sync-mysql:

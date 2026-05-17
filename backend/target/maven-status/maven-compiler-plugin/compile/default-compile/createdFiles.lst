@@ -1,0 +1,16 @@
+com\wearable\healthsync\metrics\InvalidMetricBatchException.class
+com\wearable\healthsync\metrics\DailyMetric.class
+com\wearable\healthsync\metrics\MetricSyncResponse.class
+com\wearable\healthsync\metrics\DailyMetricRepository.class
+com\wearable\healthsync\metrics\ClockConfig.class
+com\wearable\healthsync\metrics\MetricSyncService.class
+com\wearable\healthsync\metrics\MetricKeyConverter.class
+com\wearable\healthsync\HealthSyncApplication.class
+com\wearable\healthsync\metrics\MetricSyncBatchRequest.class
+com\wearable\healthsync\metrics\ValidUserId.class
+com\wearable\healthsync\metrics\DailyMetricRequest.class
+com\wearable\healthsync\metrics\ApiExceptionHandler.class
+com\wearable\healthsync\metrics\MetricKey.class
+com\wearable\healthsync\metrics\ApiError.class
+com\wearable\healthsync\metrics\MetricSyncController.class
+com\wearable\healthsync\metrics\DailyMetricResponse.class
