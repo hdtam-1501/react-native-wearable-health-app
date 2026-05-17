@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "build/test-src",
+    "rootDir": "src",
+    "noEmit": false
+  },
+  "include": [
+    "src/api/metricSync.ts",
+    "src/health/aggregation.ts",
+    "src/health/types.ts",
+    "src/sync/backgroundSync.ts",
+    "src/sync/manualSync.ts"
+  ]
+}
